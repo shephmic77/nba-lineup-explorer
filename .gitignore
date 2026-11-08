@@ -1,0 +1,14 @@
+.python-version
+.venv/
+.env
+.DS_Store
+
+frontend/node_modules
+frontend/dist/
+
+__pycache__/
+*.pgsql
+backend/static/
+
+# Built locally by backend/scripts/build_season_data.py
+backend/raw_data/
