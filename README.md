@@ -2,6 +2,8 @@
 
 A full-stack dashboard for comparing basketball lineups. It aggregates possession-level data into 1- to 5-player groups, then lets you rank and filter them by offensive, defensive, and rebounding performance.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=lineup)
+
 **Stack:** Django REST Framework, PostgreSQL, Angular
 
 It runs on the real **2025-26 NBA regular season**: 1,230 games and 246,653 possessions built from public play-by-play data.
